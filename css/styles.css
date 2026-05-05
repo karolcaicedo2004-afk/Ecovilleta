@@ -1,0 +1,707 @@
+@import url('https://fonts.googleapis.com/css2?family=Orelega+One&family=Open+Sans:wght@300;400;600;700&display=swap');
+
+/* ─── Reset & base ─────────────────────────────────── */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+/* ─── HEADER ────────────────────────────────────────── */
+header {
+    width: 100%;
+    height: 100vh;
+    background: url("../img/1\ img\ .jpg") center center;
+    background-size: cover;
+    position: relative;
+}
+
+header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+/* ─── NAV ───────────────────────────────────────────── */
+header nav {
+    width: 100%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 5%;
+    position: relative;
+    z-index: 10;
+}
+
+header nav #logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+header nav #logo img {
+    width: 50px;
+}
+
+header nav #logo span {
+    font-family: "Open Sans", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #008137;
+    max-width: 180px;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+header nav ul a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 14px;
+    border-bottom: 2px solid transparent;
+    transition: .3s;
+}
+
+header nav ul a:hover {
+    color: #008137;
+    border-bottom: 2px solid #008137;
+}
+
+header nav ul a.btn-nav {
+    background: #008137;
+    color: #ffffff;
+    border-radius: 6px;
+    border-bottom: 2px solid transparent;
+    padding: 10px 20px;
+}
+
+header nav ul a.btn-nav:hover {
+    background: #006b2d;
+    border-bottom: 2px solid transparent;
+}
+
+/* ─── HERO ──────────────────────────────────────────── */
+header #hero {
+    width: 100%;
+    padding: 12% 10%;
+    position: relative;
+    z-index: 2;
+}
+
+header #hero #hero-tag {
+    font-size: 13px;
+    font-weight: 600;
+    color: #CCD54E;
+    letter-spacing: 0.12em;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+
+header #hero h1 {
+    font-family: "Orelega One", serif;
+    font-size: clamp(2rem, 4.5vw, 3.8rem);
+    color: #ffffff;
+    margin-bottom: 30px;
+    max-width: 520px;
+    line-height: 1.15;
+}
+
+header #hero a {
+    background: #008137;
+    color: #ffffff;
+    padding: 14px 36px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    transition: .3s;
+}
+
+header #hero a:hover {
+    background: #CCD54E;
+    color: #000000;
+}
+
+header #hero #hero-horarios {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+    position: absolute;
+    right: 10%;
+    bottom: 0;
+}
+
+header #hero #hero-horarios span {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: .3s;
+}
+
+header #hero #hero-horarios span:hover {
+    color: #CCD54E;
+    border-bottom: 2px solid #CCD54E;
+}
+
+/* ─── MAIN ──────────────────────────────────────────── */
+main {
+    width: 100%;
+    position: relative;
+}
+
+/* ─── NOSOTROS ──────────────────────────────────────── */
+#Nosotros {
+    width: 100%;
+    padding: 70px 10%;
+    background: #ffffff;
+}
+
+#nosotros-titulo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+#nosotros-titulo h2 {
+    font-family: "Orelega One", serif;
+    font-size: 48px;
+    color: #000000;
+}
+
+#nosotros-titulo i {
+    font-size: 40px;
+    color: #000000;
+}
+
+#nosotros-grid {
+    display: flex;
+    width: 100%;
+    height: 280px;
+    margin-bottom: 20px;
+}
+
+#nosotros-grid #foto {
+    width: 33%;
+    overflow: hidden;
+}
+
+#nosotros-grid #foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#nosotros-grid #quienes {
+    width: 22%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+#nosotros-grid #quienes h3 {
+    font-family: "Orelega One", serif;
+    font-size: 26px;
+    color: #ffffff;
+    text-align: center;
+}
+
+#nosotros-grid #quienes-texto {
+    width: 45%;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+}
+
+#nosotros-grid #quienes-texto p {
+    font-size: 15px;
+    color: #333;
+    line-height: 1.7;
+}
+
+#nosotros-bottom {
+    display: flex;
+    gap: 0;
+    width: 100%;
+}
+
+.card-info {
+    width: 33.33%;
+    padding: 28px 24px;
+}
+
+.card-info h4 {
+    font-family: "Orelega One", serif;
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+.card-info p,
+.card-info li {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.card-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.card-info ul li {
+    margin-bottom: 6px;
+}
+
+.card-blanco-borde {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    color: #000000;
+}
+
+.card-blanco-borde h4 {
+    color: #000000;
+}
+
+.card-verde {
+    background: #008137;
+    color: #ffffff;
+}
+
+.card-verde h4,
+.card-verde h3 {
+    color: #ffffff;
+}
+
+.card-verde p,
+.card-verde li {
+    color: #ffffff;
+}
+
+.card-lima {
+    background: #CCD54E;
+    color: #000000;
+}
+
+.card-lima h4 {
+    color: #000000;
+}
+
+/* ─── SERVICIOS ─────────────────────────────────────── */
+#servicios {
+    width: 100%;
+    padding: 70px 10%;
+    background: #f9f9f9;
+}
+
+#servicios-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+#servicios-header h2 {
+    font-family: "Orelega One", serif;
+    font-size: 38px;
+    color: #000000;
+}
+
+#servicios-header i {
+    font-size: 36px;
+    color: #008137;
+}
+
+#servicios-intro {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+#servicios-intro p {
+    font-size: 15px;
+    color: #555;
+    max-width: 400px;
+}
+
+.btn-verde {
+    background: #008137;
+    color: #ffffff;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+    white-space: nowrap;
+}
+
+.btn-verde:hover {
+    background: #006b2d;
+}
+
+#foto-servicio {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 0;
+}
+
+#foto-servicio img {
+     width: 50%;
+    height: 100%;
+    object-fit: contain;
+    object-position: 100%  center right;
+}
+
+#servicios-cards {
+    display: flex;
+    width: 100%;
+    background: #008137;
+}
+
+#servicios-cards .t-servicio {
+    width: 33.33%;
+    padding: 32px 24px;
+    border-right: 1px solid #008137;
+    transition: .3s;
+}
+
+#servicios-cards .t-servicio:last-child {
+    border-right: none;
+}
+
+#servicios-cards .t-servicio:hover {
+    background: #008137;
+}
+
+#servicios-cards .t-servicio h3 {
+    font-family: "Orelega One", serif;
+    font-size: 20px;
+    color: #CCD54E;
+    margin-bottom: 12px;
+}
+
+#servicios-cards .t-servicio p {
+    font-size: 14px;
+    color: #cccccc;
+    line-height: 1.65;
+}
+
+#tipos-residuo {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 36px 0;
+    background: #008137;
+}
+
+#tipos-residuo .tipo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: #000000;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#tipos-residuo .tipo:hover {
+    color: #CCD54E;
+}
+
+#tipos-residuo .tipo i {
+    font-size: 30px;
+}
+
+#tipos-residuo .tipo p {
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ─── AGENDAMIENTO ──────────────────────────────────── */
+#agendamiento {
+    width: 100%;
+    padding: 70px 10%;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 50px;
+}
+
+#agenda-form {
+    width: 55%;
+}
+
+#agenda-form h2 {
+    font-family: "Orelega One", serif;
+    font-size: 32px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: "Open Sans", sans-serif;
+    color: #333;
+    background: #f5f5f5;
+    transition: border .3s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #008137;
+    background: #ffffff;
+}
+
+#agenda-form button.btn-verde {
+    margin-top: 10px;
+    padding: 12px 40px;
+    font-size: 15px;
+}
+
+#agenda-foto {
+    width: 45%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+#agenda-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ─── PROCESO ───────────────────────────────────────── */
+#proceso {
+    width: 100%;
+    padding: 70px 10%;
+    background: #f9f9f9;
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+#proceso-info {
+    width: 50%;
+}
+
+#proceso-info h2 {
+    font-family: "Orelega One", serif;
+    font-size: 36px;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+#proceso-info h3 {
+    font-family: "Orelega One", serif;
+    font-size: 18px;
+    color: #008137;
+    margin-bottom: 16px;
+}
+
+#proceso-info p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+#proceso-info img {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    max-height: 220px;
+}
+
+#proceso-pasos {
+    width: 50%;
+}
+
+#proceso-pasos h3 {
+    font-family: "Orelega One", serif;
+    font-size: 26px;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+#proceso-pasos ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+#proceso-pasos ul li {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+    padding-left: 14px;
+    border-left: 3px solid #008137;
+}
+
+#proceso-pasos ul li strong {
+    color: #008137;
+    font-weight: 700;
+}
+
+#proceso-pasos img {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    max-height: 220px;
+}
+
+/* ─── CONTACTO ──────────────────────────────────────── */
+#contacto {
+    width: 100%;
+    padding: 50px 10%;
+    background: #008137;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+#contacto-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    width: 75%;
+}
+
+#contacto-logo img {
+    width: 60px;
+}
+
+#contacto-info h2 {
+    font-family: "Orelega One", serif;
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+#contacto-info p {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.7;
+}
+
+#contacto-iconos {
+    display: flex;
+    gap: 16px;
+}
+
+#contacto-iconos a {
+    width: 48px;
+    height: 48px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: .3s;
+}
+
+#contacto-iconos a:hover {
+    background: #CCD54E;
+}
+
+#contacto-iconos a i {
+    color: #ffffff;
+    font-size: 20px;
+}
+
+#contacto-iconos a:hover i {
+    color: #000000;
+}
+
+/* ─── FOOTER ────────────────────────────────────────── */
+footer {
+    width: 100%;
+    padding: 40px 10%;
+    background: #000000;
+    color: #ffffff;
+    text-align: center;
+}
+
+footer p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+footer hr {
+    margin: 24px 0;
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+footer a {
+    display: inline-block;
+    margin: 0 10px;
+    transition: .3s;
+}
+
+footer a:hover {
+    transform: translateY(-3px);
+}
+
+footer a i {
+    color: #ffffff;
+    font-size: 28px;
+}
+
+footer a:hover i {
+    color: #CCD54E;
+}

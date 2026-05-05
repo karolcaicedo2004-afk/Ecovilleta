@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Villeta</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cabecera del sitio -->
+    <header>
+        <nav>
+            <a id="logo" href="index.html">
+                <img src="img/logo.png" alt="Eco Villeta Logo">
+                <span>ASOCIACIÓN DE RECUPERADORES AMBIENTALES ECO VILLETA</span>
+            </a>
+            <ul>
+                <a href="#inicio">Inicio</a>
+                <a href="#Nosotros">Nosotros</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#agendamiento">A8 gendamiento</a>
+                <a href="#contacto" class="btn-nav">Contáctanos</a>
+            </ul>
+        </nav>
+        <div>
+            <div id="hero">
+                <p id="hero-tag">REDUCIR, REUTILIZAR, RECICLAR</p>
+                <h1>RECOLECCIÓN EFICIENTE PARA UN FUTURO MAS LIMPIO</h1>
+                <a href="#servicios">Conocer más</a>
+                <div id="hero-horarios">
+                    <span>MAÑANA</span>
+                    <span>TARDE</span>
+                    <span>NOCHE</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Sección Nosotros -->
+        <section id="Nosotros">
+            <div id="nosotros-titulo">
+                <h2>NOSOTROS</h2>
+                <i class="fa-solid fa-people-group"></i>
+            </div>
+
+            <div id="nosotros-grid">
+                <div id="foto">
+                    <img src="img/nosotros.png" alt="Equipo Eco Villeta">
+                </div>
+                <div id="quienes" class="card-verde">
+                    <h3>¿Quiénes somos?</h3>
+                </div>
+                <div id="quienes-texto" class="card-blanco">
+                    <p>Recuperadores Ambientales Ecovilleta es una empresa dedicada a la recolección y gestión de residuos, promoviendo prácticas responsables con el medio ambiente.</p>
+                </div>
+            </div>
+
+            <div id="nosotros-bottom">
+                <div class="card-info card-blanco-borde">
+                    <h4>Valores:</h4>
+                    <ul>
+                        <li>Responsabilidad ambiental</li>
+                        <li>Compromiso</li>
+                        <li>Eficiencia</li>
+                        <li>Trabajo en equipo</li>
+                    </ul>
+                </div>
+                <div class="card-info card-verde">
+                    <h4>Misión:</h4>
+                    <p>Brindar servicios de recolección y aprovechamiento de residuos sólidos, contribuyendo al cuidado del medio ambiente mediante procesos eficientes y sostenibles.</p>
+                </div>
+                <div class="card-info card-lima">
+                    <h4>Visión:</h4>
+                    <p>Ser una empresa reconocida a nivel regional por su compromiso ambiental y la calidad en la prestación de servicios de recolección y reciclaje.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Servicios -->
+        <section id="servicios">
+            <div id="servicios-header">
+                <h2>Nuestros Servicios</h2>
+                <i class="fa-solid fa-recycle"></i>
+            </div>
+            <div id="servicios-intro">
+                <a href="#" class="btn-verde">Explorar soluciones</a>
+                <p>Transforma los espacios públicos con soluciones innovadoras de limpieza de residuos.</p>
+            </div>
+
+            <div id="foto-servicio">
+                <img src="img/2 img.png" alt="Camión de recolección">
+            </div>
+
+            <div id="servicios-cards">
+                <div class="t-servicio">
+                    <h3>Recolección de Residuos</h3>
+                    <p>Servicio programado para recoger residuos en hogares, empresas y comunidades.</p>
+                </div>
+                <div class="t-servicio">
+                    <h3>Reciclaje</h3>
+                    <p>Clasificación y aprovechamiento de materiales reciclables como plástico, vidrio y cartón.</p>
+                </div>
+                <div class="t-servicio">
+                    <h3>Gestión ambiental</h3>
+                    <p>Asesoría en el manejo adecuado de residuos y prácticas sostenibles.</p>
+                </div>
+            </div>
+
+            <div id="tipos-residuo">
+                <div class="tipo">
+                    <i class="fa-solid fa-house"></i>
+                    <p>Residuos Domésticos</p>
+                </div>
+                <div class="tipo">
+                    <i class="fa-solid fa-store"></i>
+                    <p>Residuos Comerciales</p>
+                </div>
+                <div class="tipo">
+                    <i class="fa-solid fa-industry"></i>
+                    <p>Residuos Industriales</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Agendamiento -->
+        <section id="agendamiento">
+            <div id="agenda-form">
+                <h2>Agendar Recolección</h2>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Nombre completo:</label>
+                        <input type="text" placeholder="Tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label>Teléfono:</label>
+                        <input type="tel" placeholder="Tu teléfono">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Dirección:</label>
+                        <input type="text" placeholder="Tu dirección">
+                    </div>
+                    <div class="form-group">
+                        <label>Correo electrónico:</label>
+                        <input type="email" placeholder="Tu correo">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Tipo de residuo:</label>
+                        <input type="text" placeholder="Tipo de residuo">
+                    </div>
+                    <div class="form-group">
+                        <label>Día/Hora:</label>
+                        <input type="datetime-local">
+                    </div>
+                </div>
+                <button type="submit" class="btn-verde">Enviar</button>
+            </div>
+            <div id="agenda-foto">
+                <img src="img/7 persona.png" alt="Recolector">
+            </div>
+        </section>
+
+        <!-- Sección Proceso -->
+        <section id="proceso">
+            <div id="proceso-info">
+                <h2>Proceso del servicio</h2>
+                <h3>¿Cómo funciona nuestro servicio?</h3>
+                <p>En Recuperadores Ambientales Ecovilleta ofrecemos un proceso sencillo y eficiente para la recolección de residuos, garantizando un manejo adecuado y responsable.</p>
+                <img src="img/8 canecas.png" alt="Proceso de reciclaje">
+            </div>
+            <div id="proceso-pasos">
+                <h3>Pasos</h3>
+                <ul>
+                    <li><strong>1. Solicitud:</strong> El usuario agenda el servicio.</li>
+                    <li><strong>2. Programación:</strong> Se asigna fecha y hora.</li>
+                    <li><strong>3. Recolección:</strong> Se recogen los residuos en el lugar indicado.</li>
+                    <li><strong>4. Clasificación:</strong> Se separan los residuos.</li>
+                    <li><strong>5. Disposición final:</strong> Se reciclan o se manejan correctamente.</li>
+                </ul>
+                <img src="img/Cómo reciclar la basura - 5 pasos 1.png" alt="Proceso">
+            </div>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contacto">
+            <div id="contacto-info">
+                <div id="contacto-logo">
+                    <img src="img/logo.png" alt="Logo">
+                </div>
+                <div>
+                    <h2>Contáctanos</h2>
+                    <p>Si deseas más información sobre nuestros servicios o agendar una recolección, no dudes en comunicarte con nosotros. En Recuperadores Ambientales Ecovilleta estamos comprometidos con brindarte una atención oportuna y eficiente.</p>
+                </div>
+            </div>
+            <div id="contacto-iconos">
+                <a href="tel:3212439492"><i class="fa-solid fa-phone"></i></a>
+                <a href="mailto:lfrestrepo004@gmail.com"><i class="fa-solid fa-gmail"></i></a>
+                <a href="https://maps.app.goo.gl/BRAvgPoA9HbTW3t96"><i class="fa-solid fa-location-dot"></i></a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy;2026 Todos los derechos reservados. Eco Villeta.</p>
+        <hr>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-square-whatsapp"></i></a>
+    </footer>
+
+</body>
+</html>
